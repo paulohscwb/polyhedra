@@ -99,6 +99,7 @@ com qualquer navegador com um dispositivo de webcam (smartphone, tablet ou noteb
  <br>O grande dirrombicosidodecacron é o dual do grande dirrombicosidodecaedro. Como o grande dirrombicosidodecaedro tem 60 faces passando pelo meio, 60 dos vértices do grande dirrombicosidodecacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa.
 <br><br><b>Faces:</b> 60 polígonos | <b>Arestas:</b> 240 | <b>Vértices:</b> 124 (60 no infinito) | <b>Ângulo diédrico:</b> 54.73°. <a href="https://polytope.miraheze.org/wiki/Great_dirhombicosidodecacron" target="_blank">Mais sobre...</a><br><a href="../ra.html" class="raAR" title="Realidade aumentada" target="_blank"></a>
 <p class="topop"><a href="#p14" class="topo">voltar ao topo</a></p>
+<hr>
 <h4>11. Tetrahemihexacron estrelado</h4>
 <a href="../vr/star_tetrahemihexacron.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/244A.png" class="foto" alt="Tetrahemihexacron estrelado"></a><img src="../ar/244.png" class="qr">
  <br>O tetrahemihexacron estrelado é uma variação do tetrahemihexacron (dual do tetrahemihexaedro). Como o tetrahemihexaedro tem três faces passando pelo centro, três dos vértices do tetrahemihexacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa.
