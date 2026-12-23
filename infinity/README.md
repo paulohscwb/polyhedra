@@ -100,6 +100,22 @@ with any browser with a webcam device (smartphone, tablet or notebook).
 <br><br><b>Faces:</b> 60 polygons | <b>Edges:</b> 240 | <b>Vertices:</b> 124 (60 at infinity)  | <b>Dihedral angle:</b> 54.73°. <a href="https://polytope.miraheze.org/wiki/Great_dirhombicosidodecacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
 <p class="topop"><a href="#p14" class="topo">back to top</a></p>
 <hr>
+<h4>11. Star tetrahemihexacron</h4>
+<a href="vr/star_tetrahemihexacron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/244A.png" class="foto" alt="Star Tetrahemihexacron"></a><img src="ar/244.png" class="qr">
+ <br>The star tetrahemihexacron is a variation of the tetrahemihexacron (the dual of the tetrahemihexahedron). Since the tetrahemihexahedron has three faces that pass through its center, three of the vertices of the tetrahemihexacron lie at ideal points infinitely far from the origin in projective space. In images and models, this is typically represented by prisms that extend for an arbitrarily long distance.
+<br><br><b>Faces:</b> 12 polygons | <b>Edges:</b> 24 | <b>Vertices:</b> 7 (3 at infinity)  | <b>Dihedral angle:</b> 90°. <a href="https://polytope.miraheze.org/wiki/Tetrahemihexacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<hr>
+<h4>12. Star hexahemioctacron</h4>
+<a href="vr/star_hexahemioctacron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/242A.png" class="foto" alt="Star Hexahemioctacron"></a><img src="ar/242.png" class="qr">
+ <br>The star hexahemioctacron is a variation of the hexahemioctacron (the dual of the cubohemioctahedron). Since the cubohemioctahedron has four faces passing through its center, four of the vertices of the hexahemioctacron lie at infinity in the real projective plane. In images and models, this is typically represented by prisms that extend for an arbitrarily long distance. This model appears the same as the analogous model for the octahemioctacron.
+<br><br><b>Faces:</b> 24 polygons | <b>Edges:</b> 48 | <b>Vertices:</b> 10 (4 at infinity)  | <b>Dihedral angle:</b> 54.74°. <a href="https://polytope.miraheze.org/wiki/Hexahemioctacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<hr>
+<h4>13. Star great dodecahemicosacron</h4>
+<a href="vr/star_great_dodecahemicosacron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/243A.png" class="foto" alt="Star Great dodecahemicosacron"></a><img src="ar/243.png" class="qr">
+ <br>The star great dodecahemicosacron is a variation of the great dodecahemicosacron (the dual of the great dodecahemicosahedron). Because the great dodecahemicosahedron has ten faces passing through its center, ten of the vertices of the great dodecahemicosacron lie at ideal points infinitely far from the origin in projective space. In images and models, this is typically represented by prisms that extend for an arbitrarily long distance. It is similar to the small dodecahemicosacron. 
+<br><br><b>Faces:</b> 60 polygons | <b>Edges:</b> 120 | <b>Vertices:</b> 22 (10 at infinity)  | <b>Dihedral angle:</b> 37.38°. <a href="https://polytope.miraheze.org/wiki/Great_dodecahemicosacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<p class="topop"><a href="#p14" class="topo">back to top</a></p>
+<hr>
 
 <br><a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/88x31.png" loading="lazy"/></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Stellation to infinity polyhedra - Visualization of polyhedra with Augmented Reality and Virtual Reality</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://paulohscwb.github.io/polyhedra/infinity/" property="cc:attributionName" rel="cc:attributionURL">Paulo Henrique Siqueira</a> is licensed with a license <a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International</a>.
 
