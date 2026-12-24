@@ -114,6 +114,26 @@ with any browser with a webcam device (smartphone, tablet or notebook).
 <a href="vr/star_great_dodecahemicosacron.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/243A.png" class="foto" alt="Star Great dodecahemicosacron"></a><img src="ar/243.png" class="qr">
  <br>The star great dodecahemicosacron is a variation of the great dodecahemicosacron (the dual of the great dodecahemicosahedron). Because the great dodecahemicosahedron has ten faces passing through its center, ten of the vertices of the great dodecahemicosacron lie at ideal points infinitely far from the origin in projective space. In images and models, this is typically represented by prisms that extend for an arbitrarily long distance. It is similar to the small dodecahemicosacron. 
 <br><br><b>Faces:</b> 60 polygons | <b>Edges:</b> 120 | <b>Vertices:</b> 22 (10 at infinity)  | <b>Dihedral angle:</b> 37.38°. <a href="https://polytope.miraheze.org/wiki/Great_dodecahemicosacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<hr>
+<h4>14. Star tetrahemihexacron v2</h4>
+<a href="vr/star_tetrahemihexacron2.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/238A.png" class="foto" alt="Star Tetrahemihexacron"></a><img src="ar/238.png" class="qr">
+ <br>The star tetrahemihexacron is a variation of the tetrahemihexacron (the dual of the tetrahemihexahedron). Since the tetrahemihexahedron has three faces that pass through its center, three of the vertices of the tetrahemihexacron lie at ideal points infinitely far from the origin in projective space. In images and models, this is typically represented by prisms that extend for an arbitrarily long distance.
+<br><br><b>Faces:</b> 12 polygons | <b>Edges:</b> 24 | <b>Vertices:</b> 7 (3 at infinity)  | <b>Dihedral angle:</b> 90°. <a href="https://polytope.miraheze.org/wiki/Tetrahemihexacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<hr>
+<h4>15. Great icosihemidodecacron v2</h4>
+<a href="vr/great_icosihemidodecacron2.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/239A.png" class="foto" alt="Great icosihemidodecacron"></a><img src="ar/239.png" class="qr">
+ <br>The great icosihemidodecacron is the dual of the great  icosihemidodecahedron. Because the great icosihemidodecahedron has six faces going through its middle, six of the great icosihemidodecacron's vertices are at an ideal points infinitely far away from the origin in projective space. This is usually represented in images and models by prisms extending an arbitrarily long distance. It appears the same as the great dodecahemidodecacron.   
+<br><br><b>Faces:</b> 30 polygons | <b>Edges:</b> 60 | <b>Vertices:</b> 26 (6 at infinity)  | <b>Dihedral angle:</b> 63.43°. <a href="https://polytope.miraheze.org/wiki/Great_icosihemidodecacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<hr>
+<h4>16. Great icosihemidodecacron v3</h4>
+<a href="vr/great_icosihemidodecacron3.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/240A.png" class="foto" alt="Great icosihemidodecacron"></a><img src="ar/240.png" class="qr">
+ <br>The great icosihemidodecacron is the dual of the great  icosihemidodecahedron. Because the great icosihemidodecahedron has six faces going through its middle, six of the great icosihemidodecacron's vertices are at an ideal points infinitely far away from the origin in projective space. This is usually represented in images and models by prisms extending an arbitrarily long distance. It appears the same as the great dodecahemidodecacron.   
+<br><br><b>Faces:</b> 30 polygons | <b>Edges:</b> 60 | <b>Vertices:</b> 26 (6 at infinity)  | <b>Dihedral angle:</b> 63.43°. <a href="https://polytope.miraheze.org/wiki/Great_icosihemidodecacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
+<hr>
+<h4>17. Great dirhombicosidodecacron v2</h4>
+<a href="vr/great_dirhombicosidodecacron2.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/241A.png" class="foto" alt="Great dirhombicosidodecacron"></a><img src="ar/241.png" class="qr">
+ <br>The great dirhombicosidodecacron is the dual of the great dirhombicosidodecahedron. Because the great dirhombicosidodecahedron has 60 faces going through its middle, 60 of the great dirhombicosidodecacron's vertices are at an ideal points infinitely far away from the origin in projective space. This is usually represented in images and models by prisms extending an arbitrarily long distance.  
+<br><br><b>Faces:</b> 60 polygons | <b>Edges:</b> 240 | <b>Vertices:</b> 124 (60 at infinity)  | <b>Dihedral angle:</b> 54.73°. <a href="https://polytope.miraheze.org/wiki/Great_dirhombicosidodecacron" target="_blank">More...</a><br><a href="ra.html" class="raAR" title="Augmented reality" target="_blank"></a>
 <p class="topop"><a href="#p14" class="topo">back to top</a></p>
 <hr>
 
