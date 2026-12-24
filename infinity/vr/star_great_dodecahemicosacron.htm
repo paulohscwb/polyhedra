@@ -17,12 +17,12 @@
 			<a-mixin id="mtl0p" material="opacity: 0.2; roughness: 0.9; metalness: 0.3;"></a-mixin>
 			<a-mixin id="texto" text="color: #4d4d4d; align:center;"></a-mixin>
 			<a-mixin id="esfera" geometry="radius: 0.138;" material="metalness:0.4; roughness:0.5;">
-			<a-asset-item id="material" src="https://paulohscwb.github.io/polyhedra/infinity/vr/outros/solidos.mtl"></a-asset-item>
+			<a-asset-item id="material" src="https://paulohscwb.github.io/polyhedra/platonic/vr/outros/solidos.mtl"></a-asset-item>
 		</a-assets>
 				
 		<a-entity position="0 0 0" scale="1 1 1">
 			<a-obj-model id="fc" src="https://paulohscwb.github.io/polyhedra/infinity/vr/outros/StarGreatDodecahemicosacron.obj" mtl="#material" scale="0.998 0.998 0.998"></a-obj-model>
-			<a-obj-model id="ar" src="https://paulohscwb.github.io/polyhedra/infinity/vr/outros/StarGreatDodecahemicosacronL.obj" mtl="#material"></a-obj-model>
+			<a-obj-model id="ar" src="https://paulohscwb.github.io/tessellation/strips/vr/gltf/StarGreatDodecahemicosacronL.obj" mtl="#material"></a-obj-model>
 			<a-sphere mixin='esfera mtl9' position='1.43 0 0.53'></a-sphere>
 			<a-sphere mixin='esfera mtl9' position='-1.43 0 -0.53'></a-sphere>
 			<a-sphere mixin='esfera mtl9' position='-1.43 0 0.53'></a-sphere>
@@ -47,7 +47,7 @@
     </a-scene>
 	<div class="box">
 		<span class="titulo">Grande dodecahemicosacron estrelado</span>
-		<br><span class="titulo">Great star dodecahemicosacron</span>
+		<br><span class="titulo">Star great dodecahemicosacron</span>
 		<hr><input type="checkbox" id="faces" checked onclick="mfaces()">faces&nbsp;&nbsp;&nbsp;  
 		<input type="checkbox" id="arestas" checked onclick="marestas()">edges&nbsp;&nbsp;&nbsp; 
 		<input type="checkbox" id="vertices" checked onclick="mvertices()">vertices
