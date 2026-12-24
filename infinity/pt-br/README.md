@@ -114,6 +114,26 @@ com qualquer navegador com um dispositivo de webcam (smartphone, tablet ou noteb
 <a href="../vr/star_great_dodecahemicosacron.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/243A.png" class="foto" alt="Grande dodecahemicosacron estrelado"></a><img src="../ar/243.png" class="qr">
  <br>O grande dodecahemicosacron estrelado é uma variação do grande dodecahemicosacron (dual do grande dodecahemicosaedro). Como o grande dodecahemicosaedro tem dez faces passando pelo meio, dez dos vértices do grande dodecahemicosacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa. É parecido com o pequeno dodecahemicosacron.
 <br><br><b>Faces:</b> 60 polígonos | <b>Arestas:</b> 120 | <b>Vértices:</b> 22 (10 no infinito) | <b>Ângulo diédrico:</b> 37.38°. <a href="https://polytope.miraheze.org/wiki/Great_dodecahemicosacron" target="_blank">Mais sobre...</a><br><a href="../ra.html" class="raAR" title="Realidade aumentada" target="_blank"></a>
+<hr> 
+<h4>14. Tetrahemihexacron estrelado v2</h4>
+<a href="../vr/star_tetrahemihexacron2.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/238A.png" class="foto" alt="Tetrahemihexacron estrelado"></a><img src="../ar/238.png" class="qr">
+ <br>O tetrahemihexacron estrelado é uma variação do tetrahemihexacron (dual do tetrahemihexaedro). Como o tetrahemihexaedro tem três faces passando pelo centro, três dos vértices do tetrahemihexacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa.
+<br><br><b>Faces:</b> 12 polígonos | <b>Arestas:</b> 24 | <b>Vértices:</b> 7 (3 no infinito) | <b>Ângulo diédrico:</b> 90°. <a href="https://polytope.miraheze.org/wiki/Tetrahemihexacron" target="_blank">Mais sobre...</a><br><a href="../ra.html" class="raAR" title="Realidade aumentada" target="_blank"></a>
+<hr>
+<h4>15. Grande icosihemidodecacron v2</h4>
+<a href="../vr/great_icosihemidodecacron2.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/239A.png" class="foto" alt="Grande icosihemidodecacron"></a><img src="../ar/239.png" class="qr">
+ <br>O grande icosihemidodecacron é o dual do grande icosihemidodecaedro. Como o grande icosihemidodecaedro tem seis faces passando pelo meio, seis dos vértices do grande icosihemidodecacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa. É parecido com o grande dodecahemidodecacron.
+<br><br><b>Faces:</b> 30 polígonos | <b>Arestas:</b> 60 | <b>Vértices:</b> 26 (6 no infinito) | <b>Ângulo diédrico:</b> 63.43°. <a href="hhttps://polytope.miraheze.org/wiki/Great_icosihemidodecacron" target="_blank">Mais sobre...</a><br><a href="../ra.html" class="raAR" title="Realidade aumentada" target="_blank"></a>
+<hr>
+<h4>16. Grande icosihemidodecacron v3</h4>
+<a href="../vr/great_icosihemidodecacron3.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/240A.png" class="foto" alt="Grande icosihemidodecacron"></a><img src="../ar/240.png" class="qr">
+ <br>O grande icosihemidodecacron é o dual do grande icosihemidodecaedro. Como o grande icosihemidodecaedro tem seis faces passando pelo meio, seis dos vértices do grande icosihemidodecacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa. É parecido com o grande dodecahemidodecacron.
+<br><br><b>Faces:</b> 30 polígonos | <b>Arestas:</b> 60 | <b>Vértices:</b> 26 (6 no infinito) | <b>Ângulo diédrico:</b> 63.43°. <a href="hhttps://polytope.miraheze.org/wiki/Great_icosihemidodecacron" target="_blank">Mais sobre...</a><br><a href="../ra.html" class="raAR" title="Realidade aumentada" target="_blank"></a>
+<hr>
+<h4>17. Grande dirrombicosidodecacron v2</h4>
+<a href="../vr/great_dirhombicosidodecacron2.htm" target="_blank" title="modelo 3D" class="fotoA"><img src="../ar/241A.png" class="foto" alt="Grande dirrombicosidodecacron"></a><img src="../ar/241.png" class="qr">
+ <br>O grande dirrombicosidodecacron é o dual do grande dirrombicosidodecaedro. Como o grande dirrombicosidodecaedro tem 60 faces passando pelo meio, 60 dos vértices do grande dirrombicosidodecacron estão em pontos ideais infinitamente distantes da origem no espaço projetivo. Isso geralmente é representado em imagens e modelos por prismas que se estendem por uma distância arbitrariamente longa.
+<br><br><b>Faces:</b> 60 polígonos | <b>Arestas:</b> 240 | <b>Vértices:</b> 124 (60 no infinito) | <b>Ângulo diédrico:</b> 54.73°. <a href="https://polytope.miraheze.org/wiki/Great_dirhombicosidodecacron" target="_blank">Mais sobre...</a><br><a href="../ra.html" class="raAR" title="Realidade aumentada" target="_blank"></a>
 <p class="topop"><a href="#p14" class="topo">voltar ao topo</a></p>
 <hr> 
  
